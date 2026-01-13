@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AZAN BILAL</string>
+    <string name="azan_haram">أذان المسجد الحرام</string>
+    <string name="azan_madina">أذان المسجد النبوي</string>
+    <string name="azan_aqsa">أذان المسجد الأقصى</string>
+    <string name="azan_full">الأذان كامل</string>
+    <string name="azan_takbir">التكبيرات الأولى فقط</string>
+    <string name="settings_adhan_title">إعدادات الأذان</string>
+    <string name="adhan_source">مصدر الأذان</string>
+    <string name="adhan_type">نوع التنبيه</string>
+</resources>
